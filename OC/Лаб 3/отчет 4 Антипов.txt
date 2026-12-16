@@ -1,0 +1,2 @@
+DOC
+antip.s 01.10.2026 12:43:23,38 C:\Users\antip.s>type "temp\temp2\отчет 3.txt" | find "DOC"
